@@ -77,6 +77,7 @@ DevOps is the combination of cultural philosophies, practices, and tools that in
 - [Trivy](https://github.com/aquasecurity/trivy) – Scanner for vulnerabilities in containers and IaC.
 - [Snyk](https://snyk.io/) – Find and fix vulnerabilities in open source and containers.
 - [Falco](https://falco.org/) – Cloud-native runtime security.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed MCP servers (keyless docs at `https://imbawallet.com/mcp/docs` + Ed25519 prepaid spend at `https://imbawallet.com/mcp/spend`) for isolated spend-capped cloud/SaaS virtual Visa/Mastercard cards with zero crypto-withdrawal endpoints.
 
 ## Collaboration & Culture
 
