@@ -40,6 +40,7 @@ DevOps is the combination of cultural philosophies, practices, and tools that in
 - [CircleCI](https://circleci.com/) – CI/CD for fast pipelines and integration.
 - [Drone](https://www.drone.io/) – Container-native, self-hosted CI/CD.
 - [Travis CI](https://travis-ci.com/) – Developer-friendly continuous integration service.
+- [ZeroLog Pipeline Converter](https://github.com/ZerologCH/pipeline-converter) - Converts CI/CD configs across GitHub Actions, GitLab CI, Forgejo, Drone, and Jenkins with secret and permission checks.
 
 ## Infrastructure as Code
 
