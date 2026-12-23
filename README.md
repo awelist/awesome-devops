@@ -78,6 +78,7 @@ DevOps is the combination of cultural philosophies, practices, and tools that in
 - [Trivy](https://github.com/aquasecurity/trivy) – Scanner for vulnerabilities in containers and IaC.
 - [Snyk](https://snyk.io/) – Find and fix vulnerabilities in open source and containers.
 - [Falco](https://falco.org/) – Cloud-native runtime security.
+- [WireGuard Manager](https://wg.vpnsmith.com/) - Hosted panel to manage WireGuard servers and peers: automatic IP allocation, encrypted key storage, .conf downloads and QR codes. Free for 1 server and 3 peers, paid plan above.
 
 ## Collaboration & Culture
 
