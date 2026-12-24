@@ -49,6 +49,7 @@ DevOps is the combination of cultural philosophies, practices, and tools that in
 - [Chef](https://www.chef.io/) – Automate infrastructure, security, and compliance.
 - [SaltStack](https://saltproject.io/) – Infrastructure automation and management.
 - [NoctHost cloud-init generator](https://nocthost.com/tools/cloud-init-generator) - Generate cloud-init user data for a new VM with a sudo user, SSH keys, and packages.
+- [systemd service file generator](https://coldwa.st/systemd-service-generator) - Build a systemd .service unit from a form (user, restart policy, environment, hardening) with the matching enable and status commands.
 
 ## Containerization
 
