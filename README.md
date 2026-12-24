@@ -70,6 +70,7 @@ DevOps is the combination of cultural philosophies, practices, and tools that in
 - [Loki](https://grafana.com/oss/loki/) – Log aggregation system for cloud-native environments.
 - [ELK Stack (Elasticsearch, Logstash, Kibana)](https://www.elastic.co/what-is/elk-stack) – Scalable search and analytics engine.
 - [Datadog](https://www.datadoghq.com/) – Cloud-scale monitoring and security.
+- [probectl](https://github.com/ctlplne/probectl) – Runs scheduled service checks from multiple locations and compares failures with network telemetry.
 - [New Relic](https://newrelic.com/) – Full-stack observability platform.
 
 ## Security & DevSecOps
