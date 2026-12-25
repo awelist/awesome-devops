@@ -62,6 +62,7 @@ DevOps is the combination of cultural philosophies, practices, and tools that in
 - [Nomad](https://www.nomadproject.io/) – Simple and flexible orchestrator for containers and non-containerized apps.
 - [OpenShift](https://www.openshift.com/) – Enterprise Kubernetes by Red Hat.
 - [Rancher](https://rancher.com/) – Kubernetes management platform.
+- [Toolforge Kubernetes YAML Validator & Formatter](https://tool-forge.online/tools/kubernetes-yaml-formatter) – Client-side browser tool to validate, lint, and format single or multi-document Kubernetes YAML manifests.
 
 ## Monitoring & Logging
 
