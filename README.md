@@ -34,6 +34,7 @@ DevOps is the combination of cultural philosophies, practices, and tools that in
 
 ## CI/CD
 
+- [Changeover](https://github.com/upWatchly/changeover) – Deploy Docker Compose services on a single host with health checks and rollback.
 - [Jenkins](https://www.jenkins.io/) – Open-source automation server.
 - [GitHub Actions](https://github.com/features/actions) – Native CI/CD for GitHub repositories.
 - [GitLab CI/CD](https://docs.gitlab.com/ee/ci/) – Built-in continuous integration for GitLab.
