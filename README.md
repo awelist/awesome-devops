@@ -65,6 +65,7 @@ DevOps is the combination of cultural philosophies, practices, and tools that in
 
 ## Monitoring & Logging
 
+- [Process Notify Agent](https://github.com/upWatchly/process-notify-agent) – Notify a Telegram chat when Docker containers start, exit, restart or change health status.
 - [Prometheus](https://prometheus.io/) – Monitoring and alerting toolkit.
 - [Grafana](https://grafana.com/) – Analytics and visualization platform.
 - [Loki](https://grafana.com/oss/loki/) – Log aggregation system for cloud-native environments.
