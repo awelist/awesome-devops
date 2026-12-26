@@ -71,6 +71,7 @@ DevOps is the combination of cultural philosophies, practices, and tools that in
 - [ELK Stack (Elasticsearch, Logstash, Kibana)](https://www.elastic.co/what-is/elk-stack) – Scalable search and analytics engine.
 - [Datadog](https://www.datadoghq.com/) – Cloud-scale monitoring and security.
 - [New Relic](https://newrelic.com/) – Full-stack observability platform.
+- [Upwatchly](https://upwatchly.com/) – Monitor HTTP endpoints, cron jobs and server metrics and publish incident updates on a status page.
 
 ## Security & DevSecOps
 
