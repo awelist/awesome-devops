@@ -1,41 +1,101 @@
-doc "Awesome Name" {
+doc "Awesome DevOps" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of awesome tools, resources, and best practices in DevOps — from automation to monitoring to collaboration.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | DevOps is the combination of cultural philosophies, practices, and tools that increases an organization’s ability to deliver applications and services at high velocity.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Getting Started" {
+    | - [What is DevOps?](https://www.redhat.com/en/topics/devops) – Overview from Red Hat.
+    | - [DevOps Handbook](https://itrevolution.com/product/the-devops-handbook/) – Seminal book on DevOps practices.
+    | - [DevOps Roadmap](https://roadmap.sh/devops) – Visual guide to becoming a DevOps engineer.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "CI/CD" {
+    | - [Jenkins](https://www.jenkins.io/) – Open-source automation server.
+    | - [GitHub Actions](https://github.com/features/actions) – Native CI/CD for GitHub repositories.
+    | - [GitLab CI/CD](https://docs.gitlab.com/ee/ci/) – Built-in continuous integration for GitLab.
+    | - [CircleCI](https://circleci.com/) – CI/CD for fast pipelines and integration.
+    | - [Drone](https://www.drone.io/) – Container-native, self-hosted CI/CD.
+    | - [Travis CI](https://travis-ci.com/) – Developer-friendly continuous integration service.
+  }
+
+  section "Infrastructure as Code" {
+    | - [Terraform](https://www.terraform.io/) – Tool for building, changing, and versioning infrastructure safely and efficiently.
+    | - [Pulumi](https://www.pulumi.com/) – Infrastructure as Code in your favorite language.
+    | - [Ansible](https://www.ansible.com/) – Simple IT automation and configuration management.
+    | - [Chef](https://www.chef.io/) – Automate infrastructure, security, and compliance.
+    | - [SaltStack](https://saltproject.io/) – Infrastructure automation and management.
+    | - [NoctHost cloud-init generator](https://nocthost.com/tools/cloud-init-generator) - Generate cloud-init user data for a new VM with a sudo user, SSH keys, and packages.
+  }
+
+  section "Containerization" {
+    | - [Docker](https://www.docker.com/) – Platform for developing, shipping, and running applications.
+    | - [Podman](https://podman.io/) – Daemonless container engine.
+    | - [Buildah](https://buildah.io/) – Build OCI images from Dockerfiles or scratch.
+  }
+
+  section "Orchestration" {
+    | - [Kubernetes](https://kubernetes.io/) – Container orchestration platform.
+    | - [Nomad](https://www.nomadproject.io/) – Simple and flexible orchestrator for containers and non-containerized apps.
+    | - [OpenShift](https://www.openshift.com/) – Enterprise Kubernetes by Red Hat.
+    | - [Rancher](https://rancher.com/) – Kubernetes management platform.
+  }
+
+  section "Monitoring & Logging" {
+    | - [Prometheus](https://prometheus.io/) – Monitoring and alerting toolkit.
+    | - [Grafana](https://grafana.com/) – Analytics and visualization platform.
+    | - [Loki](https://grafana.com/oss/loki/) – Log aggregation system for cloud-native environments.
+    | - [ELK Stack (Elasticsearch, Logstash, Kibana)](https://www.elastic.co/what-is/elk-stack) – Scalable search and analytics engine.
+    | - [Datadog](https://www.datadoghq.com/) – Cloud-scale monitoring and security.
+    | - [New Relic](https://newrelic.com/) – Full-stack observability platform.
+    | - [12happy CLI](https://github.com/12happyhq/12happy-cli) – Command-line check that asks whether a URL answers from New York, Amsterdam and Tel Aviv, with JSON output and a non-zero exit code for CI and deploy scripts.
+  }
+
+  section "Security & DevSecOps" {
+    | - [Aqua Security](https://www.aquasec.com/) – Container security platform.
+    | - [Trivy](https://github.com/aquasecurity/trivy) – Scanner for vulnerabilities in containers and IaC.
+    | - [Snyk](https://snyk.io/) – Find and fix vulnerabilities in open source and containers.
+    | - [Falco](https://falco.org/) – Cloud-native runtime security.
+  }
+
+  section "Collaboration & Culture" {
+    | - [CALMS Framework](https://puppet.com/blog/what-is-calms-framework/) – Culture, Automation, Lean, Measurement, Sharing.
+    | - [ChatOps](https://www.atlassian.com/incident-management/devops/chatops) – Collaboration and communication through chat platforms.
+    | - [DevOps Culture](https://www.atlassian.com/devops/devops-culture) – Best practices and cultural principles.
+  }
+
+  section "DevOps Platforms" {
+    | - [GitHub](https://github.com/) – Source code hosting and collaboration.
+    | - [GitLab](https://about.gitlab.com/) – Complete DevOps lifecycle platform.
+    | - [Bitbucket](https://bitbucket.org/) – Git-based source code repository from Atlassian.
+    | - [Azure DevOps](https://azure.microsoft.com/en-us/services/devops/) – Microsoft’s DevOps solution for cloud projects.
+    | - [KubeStellar Console](https://github.com/kubestellar/console) – A CNCF Sandbox multi-cluster Kubernetes management dashboard for operating workloads across edge and cloud environments.
+    | - [Agent Barn](https://github.com/aai-labs/agent-barn) – Open-source control plane for AI agents that runs on your own Kubernetes cluster and records every conversation, tool call, log and cost.
+  }
+
+  section "Learning Resources" {
+    | - [The Phoenix Project](https://itrevolution.com/product/the-phoenix-project/) – Novel about IT, DevOps, and helping your business win.
+    | - [The DevOps Toolkit YouTube](https://www.youtube.com/c/DevOpsToolkit) – Tutorials and best practices from Viktor Farcic.
+    | - [Katacoda: DevOps Scenarios](https://www.katacoda.com/courses/devops) – Interactive DevOps tutorials.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome CI](https://github.com/brandonhimpfen/awesome-ci)** – Tools and resources for continuous integration.
+    | - **[Awesome GitHub Actions](https://github.com/brandonhimpfen/awesome-github-actions)** – Curated GitHub Actions and workflows.
+    | - **[Awesome Kubernetes](https://github.com/brandonhimpfen/awesome-kubernetes)** – Kubernetes ecosystem and tooling.
+    | - **[Awesome Infrastructure as Code](https://github.com/brandonhimpfen/awesome-infrastructure-as-code)** – IaC tools and resources.
   }
 
   section "Contribute" {
@@ -45,17 +105,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
