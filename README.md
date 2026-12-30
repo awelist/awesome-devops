@@ -54,6 +54,7 @@ DevOps is the combination of cultural philosophies, practices, and tools that in
 - [Docker](https://www.docker.com/) – Platform for developing, shipping, and running applications.
 - [Podman](https://podman.io/) – Daemonless container engine.
 - [Buildah](https://buildah.io/) – Build OCI images from Dockerfiles or scratch.
+- [MOTSELL Compose Check](https://github.com/motsell/compose-check) - Offline Docker Compose migration checklist and normalized JSON comparison CLI for catching volume prefix, bind-mount, and port drift before moving hosts.
 
 ## Orchestration
 
