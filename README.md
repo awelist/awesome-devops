@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of awesome tools, resources, and best practices in DevOps — from automation to monitoring to collaboration.
 
@@ -38,6 +38,7 @@ DevOps is the combination of cultural philosophies, practices, and tools that in
 - [CircleCI](https://circleci.com/) – CI/CD for fast pipelines and integration.
 - [Drone](https://www.drone.io/) – Container-native, self-hosted CI/CD.
 - [Travis CI](https://travis-ci.com/) – Developer-friendly continuous integration service.
+- [SuperCI](https://github.com/supercorp-ai/superci) – CI router for GitHub Actions and GitLab CI that distributes jobs across local machines and cloud runners with configurable concurrency and spending limits.
 
 ## Infrastructure as Code
 
@@ -46,7 +47,7 @@ DevOps is the combination of cultural philosophies, practices, and tools that in
 - [Ansible](https://www.ansible.com/) – Simple IT automation and configuration management.
 - [Chef](https://www.chef.io/) – Automate infrastructure, security, and compliance.
 - [SaltStack](https://saltproject.io/) – Infrastructure automation and management.
-- [NoctHost cloud-init generator](https://nocthost.com/tools/cloud-init-generator) - Generate cloud-init user data for a new VM with a sudo user, SSH keys, and packages.
+- [NoctHost cloud-init generator](https://nocthost.com/tools/cloud-init-generator) — Generate cloud-init user data for a new VM with a sudo user, SSH keys, and packages.
 
 ## Containerization
 
@@ -101,10 +102,10 @@ DevOps is the combination of cultural philosophies, practices, and tools that in
 
 ## Related Awesome Lists
 
-- **[Awesome CI](https://github.com/brandonhimpfen/awesome-ci)** – Tools and resources for continuous integration.
-- **[Awesome GitHub Actions](https://github.com/brandonhimpfen/awesome-github-actions)** – Curated GitHub Actions and workflows.
-- **[Awesome Kubernetes](https://github.com/brandonhimpfen/awesome-kubernetes)** – Kubernetes ecosystem and tooling.
-- **[Awesome Infrastructure as Code](https://github.com/brandonhimpfen/awesome-infrastructure-as-code)** – IaC tools and resources.
+- [Awesome CI](https://github.com/awelist/awesome-ci) – Tools and resources for continuous integration.
+- [Awesome GitHub Actions](https://github.com/awelist/awesome-github-actions) – Curated GitHub Actions and workflows.
+- [Awesome Kubernetes](https://github.com/awelist/awesome-kubernetes) – Kubernetes ecosystem and tooling.
+- [Awesome Infrastructure as Code](https://github.com/awelist/awesome-infrastructure-as-code) – IaC tools and resources.
 
 ## Contribute
 
