@@ -69,6 +69,7 @@ DevOps is the combination of cultural philosophies, practices, and tools that in
 - [Loki](https://grafana.com/oss/loki/) – Log aggregation system for cloud-native environments.
 - [ELK Stack (Elasticsearch, Logstash, Kibana)](https://www.elastic.co/what-is/elk-stack) – Scalable search and analytics engine.
 - [Datadog](https://www.datadoghq.com/) – Cloud-scale monitoring and security.
+- [probectl](https://github.com/ctlplne/probectl) – Runs scheduled service checks from multiple locations and compares failures with network telemetry.
 - [New Relic](https://newrelic.com/) – Full-stack observability platform.
 - [12happy CLI](https://github.com/12happyhq/12happy-cli) – Command-line check that asks whether a URL answers from New York, Amsterdam and Tel Aviv, with JSON output and a non-zero exit code for CI and deploy scripts.
 
